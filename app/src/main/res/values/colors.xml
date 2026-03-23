@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App background -->
+    <color name="background">#F2F2F7</color>
+
+    <!-- Card -->
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Text colors -->
+    <color name="title_text">#1C1C1E</color>
+    <color name="secondary_text">#8E8E93</color>
+    <color name="genre_text">#3A5BAF</color>
+
+    <!-- Error message -->
+    <color name="error_text">#C0392B</color>
+
+    <!-- Genre chip background (light blue tint) -->
+    <color name="genre_chip_bg">#E8EEFF</color>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    bg_genre_chip.xml
+    Rounded rectangle used as background for the genre TextView in item_movie.xml.
+    Place this file in res/drawable/
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <solid android:color="@color/genre_chip_bg" />
+    <corners android:radius="4dp" />
+
+</shape>
